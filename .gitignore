@@ -7,3 +7,7 @@ build/
 dist/
 *.spec
 __pycache__/
+
+# 실행 중인 exe (소스와 같은 폴더에 둠)
+BatteryLog.exe
+_internal/
